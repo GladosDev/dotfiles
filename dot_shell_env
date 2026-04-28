@@ -9,7 +9,7 @@ export LESS='-R -i -g -W -M -X -F -S'
 export PYTHONDONTWRITEBYTECODE=1
 export PYTHONUNBUFFERED=1
 
-export CLASH_SUBSCRIPTION="https://sub.cocoduck.cc/sub/5458027f7da129f9/clash"
+
 
 # PATH
 [ -d "$HOME/.local/bin" ] && export PATH="$HOME/.local/bin:$PATH"
