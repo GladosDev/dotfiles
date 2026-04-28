@@ -1,0 +1,6 @@
+alias ls='ls --color=auto 2>/dev/null || ls -G 2>/dev/null || ls'
+alias ll='ls -alF'
+alias la='ls -A'
+alias l='ls -CF'
+
+. "$HOME/.shell_env"
